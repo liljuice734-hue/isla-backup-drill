@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+/drill.json
+/drill-history.json
+/demo/
+/report.html
